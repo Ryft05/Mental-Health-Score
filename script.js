@@ -5,7 +5,7 @@
    ============================================================ */
 const API_BASE_URL = "https://mental-health-score-cgxf.onrender.com";
 const PREDICT_URL = `${API_BASE_URL}/predict`;
-const REQUEST_TIMEOUT_MS = 20000;
+const REQUEST_TIMEOUT_MS = 70000;
 
 // Scale used to draw the result ring and pick a band.
 // Change these if your model's score uses a different range.
