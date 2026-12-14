@@ -5,11 +5,3 @@ pandas
 joblib
 scikit-learn==1.9.1
 numpy
-=======
-fastapi
-uvicorn
-pydantic
-joblib
-pandas
-scikit-learn
->>>>>>> 51491bc (Updated js file with deployed backened link)
